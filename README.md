@@ -1,8 +1,7 @@
 # Política de Crédito PF: simulação de regras de aprovação
 
-Case study final do Google Data Analytics Professional Certificate.
-Analisa empréstimos pessoais do Lending Club para identificar perfis
-associados à inadimplência e comparar regras de aprovação.
+Projeto trilha B do Google Data Analytics Capstone: Complete a Case Study, último curso do Google Data Analytics Professional Certificate.
+Analisa empréstimos pessoais do Lending Club para identificar perfis associados à inadimplência e comparar regras de aprovação.
 
 ## Metodologia
 Ask · Prepare · Process · Analyze · Share · Act
@@ -11,16 +10,15 @@ Ask · Prepare · Process · Analyze · Share · Act
 Python (pandas, matplotlib) · Kaggle Notebooks
 
 ## Conteúdo
-- `nome-do-notebook.ipynb`: análise completa
-- `images/`: gráficos do case
+- `casestudy-pending-club-loan-data.ipynb`: análise completa
 
 ## Links
-- Notebook no Kaggle: [link]
+- Notebook no Kaggle: [(https://www.kaggle.com/code/gabrieljun1/casestudy-pending-club-loan-data)]
 - Dados: All Lending Club Loan Data (Kaggle, Nathan George, licença CC0)
 
 ## Limitações
-Dados americanos de empréstimo pessoal, usados como simulação.
-Base com apenas empréstimos aprovados (viés de seleção).
+Dados americanos de empréstimo pessoal PF, usados como simulação.
+Base composta apenas por empréstimos aprovados (viés de seleção).
 Regra avaliada retrospectivamente, sem validação em amostra independente.
 
 ## Autor
